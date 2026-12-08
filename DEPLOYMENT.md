@@ -31,5 +31,7 @@ TTL A: 7200 (mínimo admitido por NIC.DO); CNAME: 28800 (valor existente). Conse
 - Dominio personalizado kodex.com.do guardado en GitHub Pages.
 - Los cuatro registros A del dominio raíz y el alias www fueron añadidos en NIC.DO y confirmados como Active.
 - Registros previos gaming y finanzas conservados.
-- Solutions no tiene sitio desplegado ni registro DNS; el portal incorpora el enlace solicitado.
+- Solutions no tenía sitio ni registro DNS en esa fecha.
+
+Actualización (8 de diciembre de 2026): solutions.kodex.com.do ya está publicado y los enlaces del portal llevan a él.
 - La propagación y emisión HTTPS dependen del proveedor.
